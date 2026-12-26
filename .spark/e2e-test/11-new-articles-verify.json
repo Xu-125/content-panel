@@ -1,0 +1,8 @@
+{"cases":[
+  {"id":1,"priority":"p0","description":"首页滚动查找11篇新内容卡片，验证每张封面图naturalWidth>0且标题逐字匹配"},
+  {"id":2,"priority":"p1","description":"分类筛选customer，预期列表中包含同仁堂、Babycare、凯迪仕、清华附中至少4条新卡片"},
+  {"id":3,"priority":"p1","description":"分类筛选product，预期列表中包含操作电脑升级、三方模型、简单问答免费至少3条新卡片"},
+  {"id":4,"priority":"p1","description":"分类筛选other，预期列表中包含直播周精彩、签到福利、电商直播高手至少3条新卡片"},
+  {"id":5,"priority":"p1","description":"分类筛选career，预期列表中包含销售搭档卡片"},
+  {"id":6,"priority":"p1","description":"分类筛选tutorial，预期列表中包含销售搭档卡片（双分类career+tutorial）"}
+]}

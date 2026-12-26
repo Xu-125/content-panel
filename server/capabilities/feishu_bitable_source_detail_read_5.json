@@ -1,0 +1,72 @@
+{
+  "id": "feishu_bitable_source_detail_read_5",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格来源明细表读取实例（Url修正版）",
+  "description": "读取飞书多维表格来源明细表数据，支持搜索记录和查询单条记录功能，修正了原始来源URL字段类型为Url类型",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "tableID": "tblEZnYcf9KuCbOq",
+    "fields": [
+      {
+        "name": "来源标题",
+        "readable": true,
+        "type": 1,
+        "writeable": false,
+        "bizType": "Text",
+        "id": "fld_source_title"
+      },
+      {
+        "readable": true,
+        "type": 15,
+        "writeable": false,
+        "bizType": "Url",
+        "id": "fld_original_source_url",
+        "name": "原始来源URL"
+      },
+      {
+        "enumValues": [
+          "社交外链",
+          "飞书文档",
+          "主来源(公众号核验)",
+          "变体(已剔除)"
+        ],
+        "id": "fld_url_role",
+        "name": "URL角色",
+        "readable": true,
+        "type": 3,
+        "writeable": false,
+        "bizType": "SingleSelect"
+      },
+      {
+        "name": "可访问性",
+        "readable": true,
+        "type": 3,
+        "writeable": false,
+        "bizType": "SingleSelect",
+        "enumValues": [
+          "可访问",
+          "内部可访问",
+          "不可访问",
+          "链接失效",
+          "URL缺失"
+        ],
+        "id": "fld_accessibility"
+      },
+      {
+        "bizType": "DuplexLink",
+        "id": "fld_content_main_table",
+        "name": "内容主表",
+        "readable": true,
+        "type": 18,
+        "writeable": false
+      }
+    ],
+    "tips": "仅支持searchRecords(搜索记录)和getRecord(查询单条记录)操作，不可进行写入、更新或删除操作",
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg"
+  },
+  "createdAt": 1792570070115,
+  "updatedAt": 1792570070115,
+  "createdBy": 7643640481039486142
+}

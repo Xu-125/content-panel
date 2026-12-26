@@ -1,0 +1,1 @@
+{"cases":[{"id":1,"priority":"p0","description":"首页6个视频卡片封面真实加载（naturalWidth>0），显示3:4竖版比例和播放按钮标识"},{"id":2,"priority":"p1","description":"公开API响应不含internal_meta字段"},{"id":3,"priority":"p1","description":"图文卡片总数正常，数量不受影响"}]}

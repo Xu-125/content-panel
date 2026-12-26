@@ -1,0 +1,17 @@
+{
+  "id": "feishu_bitable_search_records_1",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格内容主表搜索实例",
+  "description": "从内容展示主表（tblhdt3XtcyTlwGd）中搜索/筛选内容记录，按审核状态过滤并映射字段返回给前端",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg",
+    "tableID": "tblhdt3XtcyTlwGd",
+    "fields": []
+  },
+  "createdAt": 1792563766692,
+  "updatedAt": 1792563766692,
+  "createdBy": 7643640481039486142
+}

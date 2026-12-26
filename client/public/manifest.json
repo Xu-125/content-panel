@@ -1,0 +1,21 @@
+{
+  "name": "豆包工作 对外传播案例",
+  "short_name": "豆包工作案例",
+  "description": "豆包工作对外传播案例集中展示",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

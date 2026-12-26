@@ -1,0 +1,117 @@
+{
+  "id": "feishu_bitable_main_table_read_5",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格主表读取实例（最终修正版）",
+  "description": "读取飞书多维表格主表数据，支持搜索、单条查询和聚合统计，包含11个只读字段，无写入权限。",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg",
+    "tableID": "tblhdt3XtcyTlwGd",
+    "fields": [
+      {
+        "name": "审核状态",
+        "type": 7,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld1"
+      },
+      {
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld2",
+        "name": "规范标题",
+        "type": 1
+      },
+      {
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld3",
+        "name": "摘要",
+        "type": 1
+      },
+      {
+        "enumValues": [],
+        "id": "fld4",
+        "name": "固定分类",
+        "type": 7,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld5",
+        "name": "封面",
+        "type": 12,
+        "bizType": "Url",
+        "readable": true
+      },
+      {
+        "type": 10,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld6",
+        "name": "发布日期"
+      },
+      {
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld7",
+        "name": "发布平台",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true
+      },
+      {
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld8",
+        "name": "社交链接",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true
+      },
+      {
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld9",
+        "name": "飞书文档链接",
+        "type": 12,
+        "bizType": "Url",
+        "readable": true
+      },
+      {
+        "type": 3,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "id": "fld10",
+        "name": "应用点赞数"
+      },
+      {
+        "enumValues": [],
+        "id": "fld11",
+        "name": "来源明细",
+        "type": 19,
+        "bizType": "DuplexLink",
+        "readable": true,
+        "writeable": false
+      }
+    ]
+  },
+  "createdAt": 1792569932661,
+  "updatedAt": 1792569932661,
+  "createdBy": 7643640481039486142
+}

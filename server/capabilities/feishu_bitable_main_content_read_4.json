@@ -1,0 +1,108 @@
+{
+  "id": "feishu_bitable_main_content_read_4",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "内容展示主表读取实例",
+  "description": "从内容展示主表中读取所有字段数据，包括封面、飞书文档链接、应用点赞数等核心字段，仅用于数据读取操作",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg",
+    "tableID": "tblhdt3XtcyTlwGd",
+    "fields": [
+      {
+        "bizType": "Attachment",
+        "id": "fld封面字段ID",
+        "name": "封面",
+        "type": 17,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "readable": true,
+        "writeable": false,
+        "bizType": "Url",
+        "id": "fld飞书文档链接字段ID",
+        "name": "飞书文档链接",
+        "type": 12
+      },
+      {
+        "readable": true,
+        "writeable": false,
+        "bizType": "Number",
+        "id": "fld应用点赞数字段ID",
+        "name": "应用点赞数",
+        "type": 3
+      },
+      {
+        "writeable": false,
+        "enumValues": [],
+        "bizType": "SingleSelect",
+        "id": "fld审核状态字段ID",
+        "name": "审核状态",
+        "type": 7,
+        "readable": true
+      },
+      {
+        "bizType": "Text",
+        "id": "fld规范标题字段ID",
+        "name": "规范标题",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "bizType": "Text",
+        "id": "fld摘要字段ID",
+        "name": "摘要",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "name": "固定分类",
+        "type": 7,
+        "readable": true,
+        "writeable": false,
+        "enumValues": [],
+        "bizType": "SingleSelect",
+        "id": "fld固定分类字段ID"
+      },
+      {
+        "writeable": false,
+        "bizType": "DateTime",
+        "id": "fld发布日期字段ID",
+        "name": "发布日期",
+        "type": 10,
+        "readable": true
+      },
+      {
+        "bizType": "Text",
+        "id": "fld发布平台字段ID",
+        "name": "发布平台",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "id": "fld社交链接字段ID",
+        "name": "社交链接",
+        "type": 1,
+        "readable": true,
+        "writeable": false,
+        "bizType": "Text"
+      },
+      {
+        "name": "来源明细",
+        "type": 19,
+        "readable": true,
+        "writeable": false,
+        "bizType": "DuplexLink",
+        "id": "fld来源明细字段ID"
+      }
+    ]
+  },
+  "createdAt": 1792569754989,
+  "updatedAt": 1792569754989,
+  "createdBy": 7643640481039486142
+}

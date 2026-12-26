@@ -1,0 +1,1 @@
+{"cases":[{"id":1,"priority":"p0","description":"搜索中信戴卡，卡片封面图真实加载成功（naturalWidth>0）且非破图，卡片主体点击跳公众号链接"},{"id":2,"priority":"p1","description":"卡片底部原稿按钮跳飞书wiki原始URL"}]}

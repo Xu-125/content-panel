@@ -1,0 +1,4 @@
+{"cases":[
+  {"id":1,"priority":"p0","description":"首页找到9条指定文章卡片，验证每张卡片的「原稿」按钮href正确（对应飞书文档/wiki链接），且整卡主链接（href）仍为对应微信公众号mp链接，9条全部核对"},
+  {"id":2,"priority":"p1","description":"权限验证：匿名GET /api/content 返回200且内容可见；匿名访问 /admin 页显示403或跳登录；验证投稿页匿名可访问"}
+]}

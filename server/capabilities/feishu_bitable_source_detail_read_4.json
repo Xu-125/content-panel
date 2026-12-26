@@ -1,0 +1,58 @@
+{
+  "id": "feishu_bitable_source_detail_read_4",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格来源明细表读取实例（修正版）",
+  "description": "用于读取飞书多维表格来源明细表数据，支持searchRecords和getRecord操作",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "ZeHhbA4Mxe0X",
+    "tableID": "tblEZnYcf9KuCbOq",
+    "fields": [
+      {
+        "bizType": "Text",
+        "id": "fld_source_title",
+        "name": "来源标题",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "writeable": false,
+        "bizType": "Url",
+        "id": "fld_original_source_url",
+        "name": "原始来源URL",
+        "type": 15,
+        "readable": true
+      },
+      {
+        "bizType": "Text",
+        "id": "fld_url_role",
+        "name": "URL角色",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "bizType": "Text",
+        "id": "fld_accessibility",
+        "name": "可访问性",
+        "type": 1,
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "type": 1,
+        "readable": true,
+        "writeable": false,
+        "bizType": "Text",
+        "id": "fld_main_record_id",
+        "name": "主记录ID"
+      }
+    ]
+  },
+  "createdAt": 1792570015909,
+  "updatedAt": 1792570015909,
+  "createdBy": 7643640481039486142
+}

@@ -1,0 +1,17 @@
+{
+  "id": "feishu_bitable_source_detail_read_2",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格来源明细表读取实例",
+  "description": "用于通过主表关联的来源明细记录ID批量查询来源明细数据，补充社交链接和飞书文档链接。",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "tableID": "tblEZnYcf9KuCbOq",
+    "fields": [],
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg"
+  },
+  "createdAt": 1792563831882,
+  "updatedAt": 1792563831882,
+  "createdBy": 7643640481039486142
+}

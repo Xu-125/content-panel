@@ -1,0 +1,4 @@
+{"cases":[
+  {"id":1,"priority":"p0","description":"首页向下滚动加载全部52张卡片，逐张验证封面img naturalWidth>0，统计成功/失败数并列出失败条目标题与当前coverUrl"},
+  {"id":2,"priority":"p1","description":"逐条验证34张mmbiz远程封面：检查页面上img的src是否为mmbiz URL且naturalWidth>0；失败的列出标题、src和失败原因（404/防盗链/加载错误）"}
+]}

@@ -1,0 +1,106 @@
+{
+  "id": "feishu_bitable_main_table_read_4",
+  "pluginKey": "@official-plugins/feishu-bitable",
+  "pluginVersion": "1.0.22",
+  "name": "飞书多维表格主表读取实例（修正版）",
+  "description": "飞书多维表格主表读取实例，字段类型已修正，仅支持读取数据操作（searchRecords / getRecord / aggregateQuery），不支持写入",
+  "icon": "",
+  "paramsSchema": {},
+  "formValue": {
+    "appToken": "EGs0beQ38a6AhJsWCmCcbQffncg",
+    "tableID": "tblhdt3XtcyTlwGd",
+    "fields": [
+      {
+        "id": "fld1",
+        "name": "审核状态",
+        "type": 7,
+        "bizType": "SingleSelect",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "id": "fld2",
+        "name": "规范标题",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "id": "fld3",
+        "name": "摘要",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "readable": true,
+        "writeable": false,
+        "id": "fld4",
+        "name": "固定分类",
+        "type": 7,
+        "bizType": "SingleSelect"
+      },
+      {
+        "id": "fld5",
+        "name": "封面",
+        "type": 17,
+        "bizType": "Attachment",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "id": "fld6",
+        "name": "发布日期",
+        "type": 10,
+        "bizType": "DateTime",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "id": "fld7",
+        "name": "发布平台",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "writeable": false,
+        "id": "fld8",
+        "name": "社交链接",
+        "type": 1,
+        "bizType": "Text",
+        "readable": true
+      },
+      {
+        "name": "飞书文档链接",
+        "type": 12,
+        "bizType": "Url",
+        "readable": true,
+        "writeable": false,
+        "id": "fld9"
+      },
+      {
+        "id": "fld10",
+        "name": "应用点赞数",
+        "type": 3,
+        "bizType": "Number",
+        "readable": true,
+        "writeable": false
+      },
+      {
+        "type": 19,
+        "bizType": "DuplexLink",
+        "readable": true,
+        "writeable": false,
+        "id": "fld11",
+        "name": "来源明细"
+      }
+    ]
+  },
+  "createdAt": 1792569864866,
+  "updatedAt": 1792569864866,
+  "createdBy": 7643640481039486142
+}
