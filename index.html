@@ -145,7 +145,7 @@ function card(it){
     <a class="shot" href="${link}" target="_blank" rel="noopener">
       ${tag}
       <div class="blur" style="background-image:url('${it.cover}')"></div>
-      <img src="${it.cover}" alt="${esc(it.title)}" loading="lazy">
+      <img src="${it.cover}" alt="${esc(it.title)}" decoding="async">
     </a>
     <div class="body">
       <h3><a href="${link}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
