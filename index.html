@@ -226,7 +226,7 @@ function render(){
 
   board.innerHTML = cols.map((col, ci)=>
     '<div class="flex-1 flex flex-col" style="gap:16px;min-width:0">' +
-      col.map((it, idx)=>'<div class="rise" style="animation-delay:'+((ci*2+idx)*40)+'ms">'+card(it)+'</div>').join('') +
+      col.map((it, idx)=>'<div class="rise" style="animation-delay:'+Math.min((ci*2+idx)*40,600)+'ms">'+card(it)+'</div>').join('') +
     '</div>').join('');
 }
 
