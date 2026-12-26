@@ -10,13 +10,33 @@
 <style>
   html{ -webkit-font-smoothing:antialiased; }
   body{ background:var(--background); color:var(--card-foreground); }
+
+  /* 布局断点：侧栏 640px 起常驻，更窄时用顶部横向分类条 */
+  .sb{ display:none; }
+  .main{ padding-left:0; }
+  .m-top{ display:flex; }
+  @media (min-width:640px){
+    .sb{ display:flex; position:fixed; top:0; bottom:0; left:0; width:224px; flex-direction:column; }
+    .main{ padding-left:224px; }
+    .m-top{ display:none; }
+  }
+  @media (min-width:1024px){
+    .sb{ width:256px; }
+    .main{ padding-left:256px; }
+  }
+
+  /* 移动端分类胶囊 */
+  .m-cats{ display:flex; gap:8px; overflow-x:auto; padding:8px 0 4px; -webkit-overflow-scrolling:touch; }
+  .m-cats::-webkit-scrollbar{ display:none; }
+  .chip{ flex:0 0 auto; white-space:nowrap; padding:6px 14px; border-radius:999px; font-size:13px; border:1px solid var(--border); background:#fff; color:var(--muted-foreground); }
+  .chip-on{ background:var(--primary); border-color:var(--primary); color:#fff; font-weight:600; }
 </style>
 </head>
 <body>
 <div class="flex min-h-screen bg-background">
 
   <!-- 侧边栏 -->
-  <aside class="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 bg-sidebar border-r border-sidebar-border z-20">
+  <aside class="sb bg-sidebar border-r border-sidebar-border z-20">
     <div class="flex flex-col h-full">
       <div class="px-5 pt-5 pb-5 border-b border-sidebar-border">
         <a href="./" class="inline-block">
@@ -67,26 +87,30 @@
       </nav>
 
       <div class="p-3 space-y-3 border-t border-sidebar-border">
-        <div class="block border border-border rounded-xl p-4">
+        <a href="https://bytedance.doubaoapps.com/app/app_17gfpw2974k/share" target="_blank" rel="noopener noreferrer"
+           class="block group border border-border rounded-xl p-4 transition-all hover:border-primary/40 hover:bg-primary/5">
           <div class="flex items-center gap-2 mb-1.5">
             <svg class="w-4 h-4 text-foreground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
             <span class="font-semibold text-sm text-foreground">分享内容与实践</span>
           </div>
           <p class="text-xs text-muted-foreground leading-relaxed mb-3">有好内容想让更多人看到，或有真实实践值得分享？</p>
-          <span class="inline-flex items-center text-xs font-medium text-muted-foreground">本页为对外展示快照</span>
-        </div>
+          <span class="inline-flex items-center text-xs font-medium text-primary group-hover:underline">
+            我要分享
+            <svg class="w-3.5 h-3.5 ml-0.5 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </a>
       </div>
     </div>
   </aside>
 
   <!-- 主内容 -->
-  <div class="md:pl-64 flex-1 flex flex-col min-w-0">
-    <header class="md:hidden sticky top-0 z-10 bg-sidebar border-b border-sidebar-border px-4 py-2.5 flex items-center gap-3">
-      <div class="flex flex-col flex-1 min-w-0">
-        <span class="font-bold text-sm text-foreground leading-tight tracking-tight">豆包工作</span>
-        <span class="text-[11px] text-muted-foreground leading-tight">对外传播案例</span>
+  <div class="main flex-1 flex flex-col min-w-0">
+    <header class="m-top sticky top-0 z-10 bg-sidebar border-b border-sidebar-border px-4 pt-2.5 pb-1 flex-col">
+      <div class="flex items-center gap-3">
+        <img src="assets-app/doubaowork-logo-horizontal-black.png" alt="豆包工作" class="h-8 w-auto">
+        <span class="text-[13px] font-semibold text-foreground">对外传播案例</span>
       </div>
-      <img src="assets-app/doubaowork-logo-mark.png" alt="" class="w-8 h-8">
+      <div class="m-cats" id="catChips"></div>
     </header>
 
     <main class="flex-1">
@@ -230,17 +254,27 @@ function render(){
     '</div>').join('');
 }
 
-document.querySelectorAll('#sideNav [data-cat]').forEach(b=>{
-  b.addEventListener('click',()=>{
-    cat = b.dataset.cat;
-    document.querySelectorAll('#sideNav [data-cat]').forEach(x=>{
-      const on = x === b;
-      x.className = on ? CAT_ON : CAT_OFF;
-      x.querySelector('span').className = 'w-1 h-1 rounded-full transition-all ' + (on ? 'bg-primary scale-125' : 'bg-transparent');
-    });
-    render();
+const CATS = [['all','全部更新'],['kol','KOL 分享'],['customer','客户用例'],['product','产品更新'],['career','职业用法'],['tutorial','使用教程'],['other','其他']];
+document.getElementById('catChips').innerHTML = CATS.map(c=>'<button data-cat="'+c[0]+'" class="chip">'+c[1]+'</button>').join('');
+
+function syncCat(){
+  document.querySelectorAll('#sideNav [data-cat]').forEach(x=>{
+    const on = x.dataset.cat === cat;
+    x.className = on ? CAT_ON : CAT_OFF;
+    x.querySelector('span').className = 'w-1 h-1 rounded-full transition-all ' + (on ? 'bg-primary scale-125' : 'bg-transparent');
   });
+  document.querySelectorAll('#catChips [data-cat]').forEach(x=>{
+    x.className = 'chip' + (x.dataset.cat === cat ? ' chip-on' : '');
+  });
+}
+document.addEventListener('click', e=>{
+  const b = e.target.closest('[data-cat]');
+  if(!b) return;
+  cat = b.dataset.cat;
+  syncCat();
+  render();
 });
+syncCat();
 
 function syncTabs(){
   document.querySelectorAll('[data-media]').forEach(b=>{
