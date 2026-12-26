@@ -186,7 +186,7 @@ document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{
 });
 document.getElementById('q').oninput = e=>{kw=e.target.value.trim().toLowerCase();render();};
 
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('data.json?v=' + Date.now()).then(r=>r.json()).then(d=>{
   DATA = d.items||[];
   document.getElementById('s-total').textContent = DATA.length;
   document.getElementById('s-image').textContent = DATA.filter(x=>x.mediaType==='image').length;
